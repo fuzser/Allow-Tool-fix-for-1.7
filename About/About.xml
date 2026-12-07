@@ -13,7 +13,7 @@
 		<li>1.7</li>
 	</supportedVersions>
 	<url>https://github.com/fuzser/Allow-Tool-fix-for-1.7</url>
-	<packageId>worldleader.allowtool</packageId>
+	<packageId>UnlimitedHugs.AllowTool</packageId>
 	<description>Version: 3.14.1 (RimWorld 1.7)
 
 Original mod by UnlimitedHugs.
@@ -30,7 +30,7 @@ WHAT CHANGED IN THIS VERSION
 
 COMPATIBILITY
 
-This continued version uses the independent package ID worldleader.allowtool. Do not enable it together with the original Allow Tool. Existing saves can continue using the same Allow Tool defs and settings. HugsLib is still required.
+This continued version retains Allow Tool's original package ID for compatibility. Do not enable it together with the original Allow Tool. Existing saves can continue using the same Allow Tool defs and settings. HugsLib is still required.
 
 本版本由 WorldLeader 为 RimWorld 1.7 更新维护，原作者为 UnlimitedHugs。
 
