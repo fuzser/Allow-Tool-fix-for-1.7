@@ -1,7 +1,7 @@
 # Allow Tool - 1.7 Fix (Continued)
 
 This repository updates **Allow Tool** for RimWorld 1.7 under the independent
-package ID `UnlimitedHugs.AllowTool`. Do not enable it together with the original
+package ID `worldleader.allowtool`. Do not enable it together with the original
 Allow Tool.
 
 Original mod and source by [UnlimitedHugs](https://github.com/UnlimitedHugs/RimworldAllowTool).
